@@ -18,10 +18,15 @@ Since the training set is very small, the performance is quite poor.
 To run this version please download the file frcn_py_150.model and drop it to the folder Output inside the 
 
 project[https://www.dropbox.com/s/v0y3k2vbc5ziqoy/frcn_py_150.model?dl=0](frcn_py_150.model (to run object recognition))
+
 alternative link: [https://drive.google.com/open?id=0B1OklU3oL591UFRJclYxbDltNTA](frcn_py_150.model (to run object recognition))
+
 Note that there are some issues with the object's label
+
 Avocado = Banana
+
 Orange = Orange
+
 Onion = Apple
 
 
