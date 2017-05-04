@@ -1,7 +1,7 @@
 Welcome to the LEGO-Object-Classification wiki!
 For version May 4th, 2017 9 pm:
 Debugging objects(fruit detection):
-only train with 8 images
+only 8 images is provided for training the network
 ![training image](https://drive.google.com/file/d/0B1OklU3oL591MVpyaGJyTV8wckk/view?usp=sharing)
 
 
