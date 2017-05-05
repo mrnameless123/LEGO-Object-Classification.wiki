@@ -2,7 +2,7 @@ Welcome to the LEGO-Object-Classification wiki!
 For version May 4th, 2017 9 pm:
 Debugging objects(fruit detection):
 only 8 images is provided for training the network
-![training image](https://drive.google.com/file/d/0B1OklU3oL591MVpyaGJyTV8wckk/view?usp=sharing)
+![training image](https://lh3.ggpht.com/eXnzSC7Z1FN9qSRRSzUwYlVzT7vAtbIdluqk4sNI8sQ9uxaUHz0Ih_KjqiXuHmSjr8tX=h900)
 
 
 the irrelevant images are added to make classifier work more efficiently![negative image](https://drive.google.com/file/d/0B1OklU3oL591WHhZajJQdzZ0eTA/view?usp=sharing)
