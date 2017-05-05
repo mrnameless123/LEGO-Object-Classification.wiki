@@ -2,13 +2,14 @@ Welcome to the LEGO-Object-Classification wiki!
 For version May 4th, 2017 9 pm:
 Debugging objects(fruit detection):
 only 8 images is provided for training the network
-![training image](https://lh3.ggpht.com/eXnzSC7Z1FN9qSRRSzUwYlVzT7vAtbIdluqk4sNI8sQ9uxaUHz0Ih_KjqiXuHmSjr8tX=h900)
+![training image](https://ibb.co/gVm3Lk)![training image](https://ibb.co/iNVxfk)
 
 
-the irrelevant images are added to make classifier work more efficiently![negative image](https://drive.google.com/file/d/0B1OklU3oL591WHhZajJQdzZ0eTA/view?usp=sharing)
+
+the irrelevant images are added to make classifier work more efficiently![negative image](https://ibb.co/bN3dmQ)
 
 
-Eventually, the F-RCNN is tested with some image to evaluate the performance![test image 1](https://drive.google.com/file/d/0B1OklU3oL591d19lQWNqMGxyWXc/view?usp=sharing)
+Eventually, the F-RCNN is tested with some image to evaluate the performance![test image 1](https://ibb.co/gzScfk)![image test 2](https://ibb.co/fEv8mQ)
 
 
 ![image test 2](https://drive.google.com/file/d/0B1OklU3oL591VHVUM0c0Y0N5UE0/view?usp=sharing)
