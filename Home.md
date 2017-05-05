@@ -6,7 +6,7 @@ only 8 images is provided for training the network
 
 
 
-the irrelevant images are added to make classifier work more efficiently![negative image](https://ibb.co/bN3dmQ)
+the irrelevant images are added to make classifier work more efficiently![negative image](https://image.ibb.co/dJn4RQ/20170504_201106.jpg)
 
 
 Eventually, the F-RCNN is tested with some image to evaluate the performance![test image 1](https://ibb.co/gzScfk)![image test 2](https://ibb.co/fEv8mQ)
